@@ -1,0 +1,4 @@
+interface:
+  display_name: "Good jobAI Short Video Editor"
+  short_description: "分析、導演、剪輯並驗收直式短影音"
+  default_prompt: "Use $goodjobai-short-video-editor to analyze, direct, edit, and verify this vertical short-form video."

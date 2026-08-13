@@ -1,0 +1,19 @@
+{
+  "generated_files": [
+    ".gitignore",
+    ".goodjobai-public-export",
+    "LICENSE",
+    "README.md",
+    "skills/goodjobai-short-video-editor/SKILL.md",
+    "skills/goodjobai-short-video-editor/agents/openai.yaml",
+    "skills/goodjobai-short-video-editor/assets/cover-qa-checklist.md",
+    "skills/goodjobai-short-video-editor/assets/final-video-independent-review.json",
+    "skills/goodjobai-short-video-editor/assets/final-video-qa-checklist.md",
+    "skills/goodjobai-short-video-editor/references/editing-blueprint.md",
+    "skills/goodjobai-short-video-editor/references/technique-library.md",
+    "skills/goodjobai-short-video-editor/references/user-style.md",
+    "skills/goodjobai-short-video-editor/scripts/validate_cover_qa.py",
+    "skills/goodjobai-short-video-editor/scripts/validate_final_qa.py",
+    "skills/goodjobai-short-video-editor/user-assets.example.yaml"
+  ]
+}

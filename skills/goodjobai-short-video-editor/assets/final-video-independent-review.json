@@ -1,0 +1,51 @@
+{
+  "review_report_version": 2,
+  "project": "TODO",
+  "candidate_id": "TODO",
+  "final_master": "/absolute/path/to/final-master.mp4",
+  "final_master_realpath": "/absolute/path/to/final-master.mp4",
+  "final_master_sha256": "TODO",
+  "qa_report": "/absolute/path/to/final-master-qa.md",
+  "qa_report_sha256": "TODO",
+  "cover": "N/A",
+  "cover_sha256": "N/A",
+  "editor_agent_id": "TODO",
+  "reviewer_agent_id": "TODO",
+  "reviewer_run_id": "TODO",
+  "review_started_at": "TODO",
+  "review_completed_at": "TODO",
+  "audio_acceptance": {
+    "mode": "TODO",
+    "approver": "TODO",
+    "approved_at": "TODO",
+    "audio_pcm_sha256": "TODO",
+    "evidence": "TODO"
+  },
+  "full_playback": {
+    "audio": false,
+    "video": false,
+    "video_mode": "TODO",
+    "start_seconds": 0,
+    "end_seconds": 0,
+    "evidence": "TODO"
+  },
+  "checks": [
+    {"id": "QA01", "editor_status": "TODO", "verdict": "TODO", "evidence": "TODO", "findings": []},
+    {"id": "QA02", "editor_status": "TODO", "verdict": "TODO", "evidence": "TODO", "findings": []},
+    {"id": "QA03", "editor_status": "TODO", "verdict": "TODO", "evidence": "TODO", "findings": []},
+    {"id": "QA04", "editor_status": "TODO", "verdict": "TODO", "evidence": "TODO", "findings": []},
+    {"id": "QA05", "editor_status": "TODO", "verdict": "TODO", "evidence": "TODO", "findings": []},
+    {"id": "QA06", "editor_status": "TODO", "verdict": "TODO", "evidence": "TODO", "findings": []},
+    {"id": "QA07", "editor_status": "TODO", "verdict": "TODO", "evidence": "TODO", "findings": []},
+    {"id": "QA08", "editor_status": "TODO", "verdict": "TODO", "evidence": "TODO", "findings": []},
+    {"id": "QA09", "editor_status": "TODO", "verdict": "TODO", "evidence": "TODO", "findings": []},
+    {"id": "QA10", "editor_status": "TODO", "verdict": "TODO", "evidence": "TODO", "findings": []},
+    {"id": "QA11", "editor_status": "TODO", "verdict": "TODO", "evidence": "TODO", "findings": []},
+    {"id": "QA12", "editor_status": "TODO", "verdict": "TODO", "evidence": "TODO", "findings": []},
+    {"id": "QA13", "editor_status": "TODO", "verdict": "TODO", "evidence": "TODO", "findings": []},
+    {"id": "QA14", "editor_status": "TODO", "verdict": "TODO", "evidence": "TODO", "findings": []},
+    {"id": "QA15", "editor_status": "TODO", "verdict": "TODO", "evidence": "TODO", "findings": []}
+  ],
+  "blocking_findings": [],
+  "review_status": "BLOCKED"
+}

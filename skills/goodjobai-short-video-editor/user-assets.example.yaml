@@ -1,0 +1,20 @@
+# Copy this file to user-assets.local.yaml and use absolute local paths.
+# Never commit the local file or the referenced assets.
+
+font:
+  path: ""
+  license_confirmed: false
+
+music:
+  license_confirmed: false
+  tracks:
+    - role: opening
+      path: ""
+    - role: middle
+      path: ""
+    - role: ending
+      path: ""
+
+# Set either option to true only when intentionally chosen for the current setup.
+allow_music_free: false
+allow_system_font: false

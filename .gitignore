@@ -1,0 +1,10 @@
+skills/goodjobai-short-video-editor/user-assets.local.yaml
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*credentials*.json
+*service-account*.json
+*.key
+*.pem
